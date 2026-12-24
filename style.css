@@ -62,3 +62,63 @@ button {
 .book-card h3 {
     color: #a65d72;
 }
+
+/* Search results */
+
+#searchResults {
+    margin-top: 20px;
+}
+
+.search-result {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #eadada;
+    border-radius: 8px;
+}
+
+.search-result img,
+.book-cover {
+    width: 90px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.search-result-info {
+    flex: 1;
+}
+
+.search-result h3 {
+    margin-top: 0;
+    color: #a65d72;
+}
+
+.search-result p {
+    font-size: 14px;
+}
+
+.search-result select {
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.search-result button {
+    width: 100%;
+}
+
+#searchResults .message {
+    color: #765c65;
+}
+
+.book-details {
+    display: flex;
+    gap: 15px;
+}
+
+.book-details img {
+    width: 90px;
+    height: 130px;
+    object-fit: cover;
+}
