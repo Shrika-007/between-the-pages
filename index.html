@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,9 +14,14 @@
         <p>Your personal reading companion.</p>
     </header>
 
+    <nav class="site-nav">
+        <a href="index.html" class="active">Discover</a>
+        <a href="bookshelf.html">My Bookshelf</a>
+    </nav>
+
     <main>
         <section class="add-book">
-            <h2>Find a Book</h2>
+            <h2>Discover Books</h2>
 
             <form id="searchForm">
                 <input
@@ -30,12 +36,8 @@
 
             <div id="searchResults"></div>
         </section>
-
-        <section class="bookshelf">
-            <h2>My Bookshelf</h2>
-            <div id="bookList"></div>
-        </section>
     </main>
+
     <script src="config.js"></script>
     <script src="app.js"></script>
 </body>
