@@ -1,0 +1,64 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #fff7f5;
+    color: #443333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #a65d72;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+}
+
+.add-book, .bookshelf {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, textarea, select, button {
+    padding: 12px;
+    border: 1px solid #e5cccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #a65d72;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.book-card {
+    border: 1px solid #eadada;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.book-card h3 {
+    color: #a65d72;
+}
