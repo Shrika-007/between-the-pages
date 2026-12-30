@@ -17,14 +17,47 @@
     <nav class="site-nav">
         <a href="index.html">Discover</a>
         <a href="bookshelf.html" class="active">My Bookshelf</a>
+        <a href="recommendations.html">Recommendations</a>
     </nav>
 
     <main>
         <section class="bookshelf">
             <h2>My Collection</h2>
             <p>Your personal library, all in one place.</p>
+            <div class="bookshelf-controls">
+                <input
+                    type="text"
+                    id="bookSearch"
+                    placeholder="Search by title or author..."
+                >
 
+                <select id="statusFilter">
+                    <option value="All">All Books</option>
+                    <option value="Want to Read">Want to Read</option>
+                    <option value="Currently Reading">Currently Reading</option>
+                    <option value="Read">Read</option>
+                </select>
+                <select id="sortBooks">
+                    <option value="az">Title (A-Z)</option>
+                    <option value="newest">Recently Added</option>
+                    <option value="oldest">Oldest Added</option>
+                </select>
+            </div>
             <div id="bookList" class="book-grid"></div>
+                <div id="bookDetails" class="book-details-modal">
+                <div class="book-details-content">
+                    <button id="closeDetails" class="close-details">✕</button>
+
+                    <h2 id="detailTitle"></h2>
+                    <p id="detailAuthor"></p>
+                    <p id="detailGenre"></p>
+                    <p id="detailPublished"></p>
+                    <p id="detailPages"></p>
+
+                    <h3>About this book</h3>
+                    <p id="detailDescription"></p>
+                </div>
+            </div>
         </section>
     </main>
 

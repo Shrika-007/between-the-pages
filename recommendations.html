@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommendations | Between the Pages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Between the Pages</h1>
+        <p>Find your next favourite read.</p>
+    </header>
+
+    <nav class="site-nav">
+        <a href="index.html">Discover</a>
+        <a href="bookshelf.html">My Bookshelf</a>
+        <a href="recommendations.html" class="active">Recommendations</a>
+    </nav>
+
+    <main>
+        <section class="recommendations">
+
+            <h2>What do you feel like reading?</h2>
+
+            <p>
+                Describe your ideal next read. The more specific, the better.
+            </p>
+
+            <div class="preference-input">
+                <textarea
+                    id="preferenceInput"
+                    rows="5"
+                    placeholder="I'm looking for a fantasy romance with intense yearning, enemies to lovers, morally grey characters and a happy ending..."
+                ></textarea>
+
+                <button id="recommendButton">
+                    Find My Next Read
+                </button>
+            </div>
+
+            <div id="recommendationResults">
+
+                <section>
+                    <h2>From Your Bookshelf</h2>
+                    <p>Books you already own that match your preferences.</p>
+                    <div id="collectionResults"></div>
+                </section>
+
+                <section>
+                    <h2>Discover Something New</h2>
+                    <p>Books you might want to add to your collection.</p>
+                    <div id="discoveryResults"></div>
+                </section>
+
+            </div>
+
+        </section>
+    </main>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
